@@ -7,7 +7,7 @@ const path = require('path');
 puppeteer.use(StealthPlugin());
 
 // 🎛️ COUPLING CONFIGURATION (ISOLATED FB PIPELINE)
-const FB_DISCORD_WEBHOOK_URL = 'https://discord.com/api/webhooks/1516345043365920881/4_SzkJFHkJKcEj4asD_09Xy9DERUVLKkkXtf1fRsWQpmQXMqgK_Mrh-8WXZrsnNoKr4L'; 
+const FB_DISCORD_WEBHOOK_URL = process.env.FB_DISCORD_WEBHOOK_URL || process.env.DISCORD_WEBHOOK || ''; 
 const DB_FILE = path.join(__dirname, 'seen_fb_ads.json');
 const MAX_DB_SIZE = 2000;
 

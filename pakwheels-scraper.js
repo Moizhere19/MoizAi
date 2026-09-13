@@ -6,7 +6,7 @@ const path = require('path');
 
 puppeteer.use(StealthPlugin());
 
-const DISCORD_WEBHOOK = 'https://discord.com/api/webhooks/1516120799038275665/bDyYMwOCs6kJQFlMysG-jCUTIYhahfXPTvozJC-jC1EhkLSCJzJ_VakPbuU8TIV_5M3W';
+const DISCORD_WEBHOOK = process.env.DISCORD_WEBHOOK || '';
 const DB_FILE = path.join(__dirname, 'seen_pw.json');
 
 async function sendProfessionalAlert(title, price, link, platform) {
