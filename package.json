@@ -1,7 +1,7 @@
 {
   "dependencies": {
     "axios": "^1.18.0",
-    "puppeteer": "^25.1.0",
+    "puppeteer": "^26.0.0",
     "puppeteer-extra": "^3.3.6",
     "puppeteer-extra-plugin-stealth": "^2.11.2"
   },
@@ -9,9 +9,9 @@
   "version": "1.0.0",
   "description": "",
   "main": "scraper.js",
-  "devDependencies": {},
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "lint": "node --check fb_tracker.js && node --check olx-scraper.js && node --check pakwheels-scraper.js && node --check test_discord.js",
+    "test": "node --test"
   },
   "repository": {
     "type": "git",
